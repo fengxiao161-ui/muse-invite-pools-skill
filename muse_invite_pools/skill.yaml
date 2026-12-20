@@ -1,0 +1,5 @@
+name: "muse_invite_pools"
+title: "Muse 邀请码互助池投递"
+description: "Submit the user's Muse invite code to community mutual-aid pools and report which pools accepted it, for use when the user wants more referral token quota."
+category: "Work and knowledge"
+include_in_prompt: false
